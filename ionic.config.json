@@ -1,0 +1,7 @@
+{
+  "name": "aba1",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}
